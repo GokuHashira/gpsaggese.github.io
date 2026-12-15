@@ -490,3 +490,10 @@ with every number in this post.
 
 To see the threshold yourself, give the 1M model a two-step word problem on your
 laptop, then give the same problem to the 50M model and compare the steps they write.
+
+## Acknowledgments
+
+We thank Professor GP Saggese and the MSML610 teaching assistants for giving us the
+chance to work on this project, and for their guidance and feedback along the way.
+We also thank the University of Maryland for access to the Zaratan high-performance
+computing cluster, where we trained and evaluated all six models.
