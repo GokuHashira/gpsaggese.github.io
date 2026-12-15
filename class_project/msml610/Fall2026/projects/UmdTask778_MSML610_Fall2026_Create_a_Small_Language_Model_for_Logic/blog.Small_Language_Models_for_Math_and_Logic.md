@@ -35,8 +35,6 @@ You will find the architecture, the data, the settings of each training stage, t
 hardware, our mistakes and the results below. The six models are public on Hugging
 Face, and the code and the paper are linked at the end.
 
-_This post summarizes our MSML610 class project at the University of Maryland._
-
 ## The Models at a Glance
 
 The family, in model-card form:
